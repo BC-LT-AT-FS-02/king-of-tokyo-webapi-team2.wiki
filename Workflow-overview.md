@@ -25,7 +25,7 @@ In case the tests execution finishes with error the changes will be rejected and
 Once the building and testing processes are done the pipeline will generate some reports that will grate the overall quality of the project based on good programming practices, code coverage, security, etc.
 If the project doesn't meet the requirements defined for each report the changes can be rejected in order to prevent security issues or decrease the quality of the code below the thresholds defined by the team (and the PO) in charge of the project.
 
-* **Release: **
+* **Release:** 
 After all the previous requirements have been successfully passed the project will prepare the assets for the new release candidate in order to proceed with the rest of the steps in the development process.
 
 ## Development flow:
