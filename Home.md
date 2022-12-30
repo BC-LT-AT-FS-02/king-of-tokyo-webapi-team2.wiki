@@ -2,9 +2,9 @@
 # KING OF TOKYO
 
 ## Table of Contents
-1. [What is King of Tokyo?](#explanation)
+1. [What is King of Tokyo?](#what-is-king-of-tokyo?)
 2. [Rulebook](#rulebook)
-3. [What do we accomplish?](#goals)
+3. [What do we accomplish?](#what-do-we-accomplish?)
 
 ## What is King of Tokyo?
 King of Tokyo is a 2-6 multiplayer gameboard where you play as mutant monsters, gigantic robots, or strange aliens—all of whom are destroying Tokyo and whacking each other to become the one and only King of Tokyo. 
