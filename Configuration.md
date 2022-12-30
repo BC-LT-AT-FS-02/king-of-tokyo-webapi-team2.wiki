@@ -1,6 +1,8 @@
 1. [Technologies and Tools](#technologies-and-tools)
 2. [Branching Strategy](#branching-strategy)
 3. [Virtual Machine Setup](#virtual-machine-setup)
+4. [GitHub Actions](#github-actions)
+5. [Github Runner and Self-hosted Runner](#github-runner-and-self-hosted-runner)
 
 ## Technologies and Tools
 
