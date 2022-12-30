@@ -1,7 +1,6 @@
 ![kot](https://cf.geekdo-images.com/m_RzXpHURC0_xLkvRSR_sw__opengraph/img/EtHvLJyDLe8vDUPKrp9DHbKTnRI=/fit-in/1200x630/filters:strip_icc()/pic3043734.jpg)
 # KING OF TOKYO
 
-## Table of Contents
 1. [What is King of Tokyo?](#what-is-king-of-tokyo?)
 2. [Rulebook](#rulebook)
 3. [What do we accomplish?](#what-do-we-accomplish?)
