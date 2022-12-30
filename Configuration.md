@@ -5,24 +5,24 @@
 ## Technologies and Tools
 
 **Development**
-> SOURCE-CODE EDITOR: [_VS Code_](https://code.visualstudio.com) 
-> LANGUAGE: [_C#_](https://code.visualstudio.com/docs/languages/csharp)
-> FRAMEWORK: [_.NET 6.0_](https://dotnet.microsoft.com/es-es/)
-> VERSION CONTROL SYSTEM: [_Git_](https://git-scm.com)
-> VERSION CONTROL PLATFORM: [_GitHub_](https://github.com)
-> REST API FRAMEWORK: [_ASP.NET Web API_](https://dotnet.microsoft.com/en-us/apps/aspnet/apis)
-> UNIT TESTING: [_xUnit_](https://xunit.net)
-> API TESTING: [_Postman_](https://www.postman.com)
-> MOCKING LIBRARY: Moq
-> DATABASE: [_Mongo DB and Mongo DB Compass_](https://www.nuget.org)
+- SOURCE-CODE EDITOR: [_VS Code_](https://code.visualstudio.com) 
+- LANGUAGE: [_C#_](https://code.visualstudio.com/docs/languages/csharp)
+- FRAMEWORK: [_.NET 6.0_](https://dotnet.microsoft.com/es-es/)
+- VERSION CONTROL SYSTEM: [_Git_](https://git-scm.com)
+- VERSION CONTROL PLATFORM: [_GitHub_](https://github.com)
+- REST API FRAMEWORK: [_ASP.NET Web API_](https://dotnet.microsoft.com/en-us/apps/aspnet/apis)
+- UNIT TESTING: [_xUnit_](https://xunit.net)
+- API TESTING: [_Postman_](https://www.postman.com)
+- MOCKING LIBRARY: Moq
+- DATABASE: [_Mongo DB and Mongo DB Compass_](https://www.nuget.org)
  
 **Operations** 
-- VIRTUALIZATION SOFTWARE: Virtual Box 
-- VIRTUAL MACHINE MANAGER: Vagrant 
-- IMAGE CONTENARAIZER: Docker Hub 
-- CODE QUALITY SCANNER: Sonar Qube 
-- PACKAGE MANAGER: Nuget 
-- SELF-HOSTED RUNNER: Github Runners 
+- VIRTUALIZATION SOFTWARE: [_Virtual Box_](https://www.virtualbox.org)
+- VIRTUAL MACHINE MANAGER: [_Vagrant_](https://www.vagrantup.com)
+- IMAGE CONTENARAIZER: [_Docker Hub_](https://hub.docker.com)
+- CODE QUALITY SCANNER: [_Sonar Qube_](https://www.sonarsource.com/products/sonarcloud/?gads_campaign=SC-Class07-Brand&gads_ad_group=SonarCloud&gads_keyword=sonarcloud%20analysis&gclid=Cj0KCQiAtbqdBhDvARIsAGYnXBOVX_C1103BALIpY76S7c5WpB5Aj6WCpc3WUHPrKHRn36Sk5KTAHl0aAskuEALw_wcB) 
+- PACKAGE MANAGER: [_Nuget_](https://www.nuget.org)
+- SELF-HOSTED RUNNER: [_Github Runners_](https://docs.github.com/en/actions/using-github-hosted-runners/about-github-hosted-runners)
 - SERVER: AWS
 
 ## Branching Strategy
