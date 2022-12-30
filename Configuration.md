@@ -1,6 +1,6 @@
-* [Technologies and Tools](#technologies-and-tools)
-* [Branching Strategy](#branching-strategy)
-* [Virtual Machine Setup](#virtual-machine-setup)
+1. [Technologies and Tools](#technologies-and-tools)
+2. [Branching Strategy](#branching-strategy)
+3. [Virtual Machine Setup](#virtual-machine-setup)
 
 ## Technologies and Tools
 
