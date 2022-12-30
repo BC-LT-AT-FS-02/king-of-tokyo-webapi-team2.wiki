@@ -61,3 +61,10 @@ vagrant halt
 ## GitHub Actions
 
 ## Self-hosted Runner
+A self-hosted runner is a tool that allows you to run your GitHub Actions workflows on your own infrastructure, rather than on the shared runner infrastructure provided by GitHub. The benefit of using this tool is to be able to run your workflows on a specific platform or environment having more control over the resources used to run them.
+
+To set up a self-hosted runner, you will need to install the GitHub Actions runner software on the virtual machine previously created. Once the runner software is installed, you can register the runner with your GitHub repository using a token. These steps are automatically runned by the [_Vagrantfile_](https://github.com/BC-LT-AT-FS-02/kot-gh-self-hosted-runner/blob/main/Vagrantfile).
+
+Once the runner is registered, you can use it to run your workflows by specifying the runner in the workflow configuration [_files_](https://github.com/BC-LT-AT-FS-02/king-of-tokyo-webapi-team2/tree/main/.github/workflows). The runner will download the necessary code and dependencies for the workflow, and then execute the steps defined in the workflow.
+
+You can also set up multiple runners to run your workflows in parallel, which can be useful for speeding up the execution of your workflows.
