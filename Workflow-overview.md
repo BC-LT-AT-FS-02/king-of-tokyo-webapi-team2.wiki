@@ -34,8 +34,7 @@ The domain of this process will only cover the steps related to the code impleme
 ![](https://i.imgur.com/RZuvmDb.png)
 
 ## NuGet packaging flow:
-
-Missing/Pending
+This flow is the continuation of the project main process and its executed after the development flow has successfully been completed and its in charge of the creation and the publish of a NuGet package with the new changes that have been integrated in the code.
 
 ![](https://i.imgur.com/4oLV4oJ.png)
 
