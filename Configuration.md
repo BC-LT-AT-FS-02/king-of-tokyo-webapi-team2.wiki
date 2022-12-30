@@ -1,4 +1,3 @@
-## Table of Contents
 * [Technologies and Tools](#technologies-and-tools)
 * [Branching Strategy](#branching-strategy)
 * [Virtual Machine Setup](#virtual-machine-setup)
