@@ -5,7 +5,7 @@
 ## Technologies and Tools
 
 **Development**
-- SOURCE-CODE EDITOR: [_VS Code_] (https://code.visualstudio.com) 
+> SOURCE-CODE EDITOR: [_VS Code_] (https://code.visualstudio.com) 
 - LANGUAGE: [_C#_] (https://code.visualstudio.com/docs/languages/csharp)
 - FRAMEWORK: [_.NET 6.0_] (https://dotnet.microsoft.com/es-es/)
 - VERSION CONTROL SYSTEM: [_Git_] (https://git-scm.com)
