@@ -5,16 +5,16 @@
 ## Technologies and Tools
 
 **Development**
-- SOURCE-CODE EDITOR: VS Code 
-- LANGUAGE: C# 
-- FRAMEWORK: .NET 6.0 
-- VERSION CONTROL SYSTEM: Git 
-- VERSION CONTROL PLATFORM: GitHub 
-- REST API FRAMEWORK: ASP.NET Web API 
-- UNIT TESTING: xUnit 
-- API TESTING: Postman 
-- MOCKING LIBRARY: Moq 
-- DATABASE: Mongo DB and Mongo DB Compass 
+- SOURCE-CODE EDITOR: [_VS Code_] (https://code.visualstudio.com) 
+- LANGUAGE: [_C#_] (https://code.visualstudio.com/docs/languages/csharp)
+- FRAMEWORK: [_.NET 6.0_] (https://dotnet.microsoft.com/es-es/)
+- VERSION CONTROL SYSTEM: [_Git_] (https://git-scm.com)
+- VERSION CONTROL PLATFORM: [_GitHub_] (https://github.com)
+- REST API FRAMEWORK: [_ASP.NET Web API_] (https://dotnet.microsoft.com/en-us/apps/aspnet/apis)
+- UNIT TESTING: [_xUnit_] (https://xunit.net)
+- API TESTING: [_Postman_] (https://www.postman.com)
+- MOCKING LIBRARY: [_Moq_] 
+- DATABASE: [_Mongo DB and Mongo DB Compass_] (https://www.nuget.org)
  
 **Operations** 
 - VIRTUALIZATION SOFTWARE: Virtual Box 
