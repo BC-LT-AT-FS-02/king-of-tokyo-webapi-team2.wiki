@@ -2,7 +2,7 @@
 2. [Branching Strategy](#branching-strategy)
 3. [Virtual Machine Setup](#virtual-machine-setup)
 4. [GitHub Actions](#github-actions)
-5. [Github Runner and Self-hosted Runner](#github-runner-and-self-hosted-runner)
+5. [Self-hosted Runner](#self-hosted-runner)
 
 ## Technologies and Tools
 
@@ -60,4 +60,4 @@ vagrant halt
 
 ## GitHub Actions
 
-## Github Runner and Self-hosted Runner
+## Self-hosted Runner
