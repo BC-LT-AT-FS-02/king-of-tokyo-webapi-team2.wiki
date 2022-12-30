@@ -72,7 +72,9 @@ Follow these steps to create your runner:
 vagrant plugin install vagrant-docker-compose
 ```
 3. Replace enviroment variables inside 'kot-gh-self-hosted-runner.sh' file located in the cloned repository.
+<br>
 Replace the <RUNNER_TOKEN> using the token provided by Github Self-hosted runner (within Configure step): https://github.com/BC-LT-AT-FS-02/king-of-tokyo-webapi-team1/settings/actions/runners/new?arch=x64&os=linux 
+<br>
 Replace the <YOUR_TEAM>-<YOUR_NAME> variables according to your information.
 4. Reload your VM to create the runner.
 ```
