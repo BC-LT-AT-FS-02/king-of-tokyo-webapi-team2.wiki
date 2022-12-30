@@ -61,10 +61,28 @@ vagrant halt
 ## GitHub Actions
 
 ## Self-hosted Runner
-A self-hosted runner is a tool that allows you to run your GitHub Actions workflows on your own infrastructure, rather than on the shared runner infrastructure provided by GitHub. The benefit of using this tool is to be able to run your workflows on a specific platform or environment having more control over the resources used to run them.
+A self-hosted runner is a tool that allows you to run your GitHub Actions workflows on your own infrastructure, rather than on the shared runner infrastructure provided by GitHub. The benefit of using this tool is to be able to run your workflows on a specific platform or environment having more control over the resources used to run them. In our case, we are using the self-hosted runners to run the docker build-image workflow.
 
-To set up a self-hosted runner, you will need to install the GitHub Actions runner software on the virtual machine previously created. Once the runner software is installed, you can register the runner with your GitHub repository using a token. These steps are automatically runned by the [_Vagrantfile_](https://github.com/BC-LT-AT-FS-02/kot-gh-self-hosted-runner/blob/main/Vagrantfile).
+To set up your self-hosted runner, you will need to install the GitHub Actions runner software on the virtual machine previously created. Once the runner software is installed, you can register the runner with your GitHub repository using a token. These steps are defined in the [_Vagrantfile_](https://github.com/BC-LT-AT-FS-02/kot-gh-self-hosted-runner/blob/main/Vagrantfile) used for this project.
 
-Once the runner is registered, you can use it to run your workflows by specifying the runner in the workflow configuration [_files_](https://github.com/BC-LT-AT-FS-02/king-of-tokyo-webapi-team2/tree/main/.github/workflows). The runner will download the necessary code and dependencies for the workflow, and then execute the steps defined in the workflow.
+Follow these steps to create your runner:
+1. Clone this [_repository_](https://github.com/BC-LT-AT-FS-02/kot-gh-self-hosted-runner) in your VM.
+2. Run docker-compose installation for vagrant in your local pc
+```
+vagrant plugin install vagrant-docker-compose
+```
+3. Replace enviroment variables inside 'kot-gh-self-hosted-runner.sh' file located in the cloned repository.
+Replace the <RUNNER_TOKEN> using the token provided by Github Self-hosted runner (within Configure step): https://github.com/BC-LT-AT-FS-02/king-of-tokyo-webapi-team1/settings/actions/runners/new?arch=x64&os=linux 
+Replace the <YOUR_TEAM>-<YOUR_NAME> variables according to your information.
+4. Reload your VM to create the runner.
+```
+vagrant reload --provision
+```
 
-You can also set up multiple runners to run your workflows in parallel, which can be useful for speeding up the execution of your workflows.
+Once the runner is registered, you can use it to run your workflows by specifying the runner in the workflow configuration [_files_](https://github.com/BC-LT-AT-FS-02/king-of-tokyo-webapi-team2/tree/main/.github/workflows). 
+```
+runs-on: self-hosted
+```
+The runner will download the necessary code and dependencies for the workflow, and then execute the steps defined in the workflow.
+
+You can also set up multiple runners to run your workflows in parallel, which can be useful for speeding up the execution of your workflows. For this project, each team member should have his own runner created in the repository.
