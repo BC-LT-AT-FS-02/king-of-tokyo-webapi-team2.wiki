@@ -10,7 +10,6 @@ In this project the automation domain will cover the following steps:
 
 * **Source control:**
 This is our first step in our automation process and it acts as a trigger for the following steps in the development process. This step starts right after one of the developers integrate changes in the repository and its basically in charge of storing and managing the source code.
-
 After a change has been pushed this step will create a series of automated jobs using the GitHub actions service that will be in charge of validate the quality of the code in order to be able to accept those changes in the main repository and setup a release candidate of the project.
 
 * **Building:**
