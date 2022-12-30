@@ -4,26 +4,27 @@
 * [Virtual Machine Setup](#virtual-machine-setup)
 
 ## Technologies and Tools
-- Development 
-SOURCE-CODE EDITOR: VS Code 
-LANGUAGE: C# 
-FRAMEWORK: .NET 6.0 
-VERSION CONTROL SYSTEM: Git 
-VERSION CONTROL PLATFORM: GitHub 
-REST API FRAMEWORK: ASP.NET Web API 
-UNIT TESTING: xUnit 
-API TESTING: Postman 
-MOCKING LIBRARY: Moq 
-DATABASE: Mongo DB and Mongo DB Compass 
+
+**Development**
+- SOURCE-CODE EDITOR: VS Code 
+- LANGUAGE: C# 
+- FRAMEWORK: .NET 6.0 
+- VERSION CONTROL SYSTEM: Git 
+- VERSION CONTROL PLATFORM: GitHub 
+- REST API FRAMEWORK: ASP.NET Web API 
+- UNIT TESTING: xUnit 
+- API TESTING: Postman 
+- MOCKING LIBRARY: Moq 
+- DATABASE: Mongo DB and Mongo DB Compass 
  
--Operations 
-VIRTUALIZATION SOFTWARE: Virtual Box 
-VIRTUAL MACHINE MANAGER: Vagrant 
-IMAGE CONTENARAIZER: Docker Hub 
-CODE QUALITY SCANNER: Sonar Qube 
-PACKAGE MANAGER: Nuget 
-SELF-HOSTED RUNNER: Github Runners 
-SERVER: AWS
+**Operations** 
+- VIRTUALIZATION SOFTWARE: Virtual Box 
+- VIRTUAL MACHINE MANAGER: Vagrant 
+- IMAGE CONTENARAIZER: Docker Hub 
+- CODE QUALITY SCANNER: Sonar Qube 
+- PACKAGE MANAGER: Nuget 
+- SELF-HOSTED RUNNER: Github Runners 
+- SERVER: AWS
 
 ## Branching Strategy
 We decided to use the GitHub Flow branching strategy because we needed  a simple workflow that allows a small team like ours to manage our work and our development process. As the application doesn't require to support  multiple versions, this flow is a perfect fit for our needs. 
