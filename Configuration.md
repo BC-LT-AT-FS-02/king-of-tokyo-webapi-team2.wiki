@@ -36,7 +36,7 @@ Our developers create feature branches that should contain work on new features 
  
 The main idea behind this model is keeping the main code in a constant deployable state and support continuous integration and continuous delivery processes.
 <br>
-[![github flow](https://i0.wp.com/build5nines.com/wp-content/uploads/2018/01/GitHub-Flow.png?fit=900%2C310&ssl=1)
+[!github flow](https://i0.wp.com/build5nines.com/wp-content/uploads/2018/01/GitHub-Flow.png?fit=900%2C310&ssl=1)
 
 ## Virtual Machine Setup
 - Prerequisites:
