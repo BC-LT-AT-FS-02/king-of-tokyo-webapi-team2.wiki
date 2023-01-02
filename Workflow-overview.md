@@ -40,7 +40,7 @@ This flow is the continuation of the project main process and its executed after
 
 ## Docker image flow:
 
-Missing/Pending
+This flow is triggered after a change occurs in the main branch and will basically build and push a functional docker image of the KOT project to docker hub. It is a completely independent pipeline and it'll run on a self hosted runner of GitHub actions.
 
 ![](https://i.imgur.com/mEnOPdC.png)
 
