@@ -28,13 +28,14 @@
 - SERVER: AWS
 
 ## Branching Strategy
-We decided to use the GitHub Flow branching strategy because we needed  a simple workflow that allows a small team like ours to manage our work and our development process. As the application doesn't require to support  multiple versions, this flow is a perfect fit for our needs. 
+We decided to use the [_GitHub Flow_](https://docs.github.com/en/get-started/quickstart/github-flow) branching strategy because we needed  a simple workflow that allows a small team like ours to manage our work and our development process. As the application doesn't require to support  multiple versions, this flow is a perfect fit for our needs. 
  
 In this strategy, we started off with the main branch that contains our production code. 
  
 Our developers create feature branches that should contain work on new features or bug fixes and that will be merged back into the main branch when the work is finished and properly reviewed. Once they are merged, these features branches will be deleted from the repository. 
  
 The main idea behind this model is keeping the main code in a constant deployable state and support continuous integration and continuous delivery processes.
+[![github flow](https://i0.wp.com/build5nines.com/wp-content/uploads/2018/01/GitHub-Flow.png?fit=900%2C310&ssl=1)
 
 ## Virtual Machine Setup
 - Prerequisites:

@@ -2,7 +2,7 @@
 # KING OF TOKYO
 
 1. [What is King of Tokyo?](#what-is-king-of-tokyo?)
-2. [Rulebook](#rulebook)
+2. [KoT Rulebook](#kot-rulebook)
 3. [What do we accomplish?](#what-do-we-accomplish?)
 
 ## What is King of Tokyo?
@@ -14,8 +14,9 @@ The fiercest player will occupy Tokyo, and earn extra victory points, but that p
  
 In order to win the game, one must either destroy Tokyo by accumulating 20 victory points, or be the only surviving monster once the fighting has ended. 
 
-## Rulebook
+## KoT Rulebook
 https://cdn.shopify.com/s/files/1/0049/3351/7425/files/KOT2-rulebook_EN.pdf?1387
 
 ## What do we accomplish?
+The KOT project is a REST API service that contains among other things, models, services, and controllers that allows to setup and configure a King of Tokyo board game based on the pre existing rules. The REST API contains 'Monster', 'Player', 'Game', and more, where it's possible to retrieve, post, update, or delete data from the cloud hosted database through the endpoints we put in place.
 
