@@ -1,8 +1,7 @@
 1. [Technologies and Tools](#technologies-and-tools)
 2. [Branching Strategy](#branching-strategy)
 3. [Virtual Machine Setup](#virtual-machine-setup)
-4. [GitHub Actions](#github-actions)
-5. [Self-hosted Runner](#self-hosted-runner)
+5. [Runners](#runners)
 
 ## Technologies and Tools
 
@@ -62,8 +61,20 @@ vagrant halt
 
 ## GitHub Actions
 
-## Self-hosted Runner
-A self-hosted runner is a tool that allows you to run your GitHub Actions workflows on your own infrastructure, rather than on the shared runner infrastructure provided by GitHub. The benefit of using this tool is to be able to run your workflows on a specific platform or environment having more control over the resources used to run them. In our case, we are using the self-hosted runners to run the docker build-image workflow.
+## Runners
+![](https://res.cloudinary.com/practicaldev/image/fetch/s--AooPIzT9--/c_limit%2Cf_auto%2Cfl_progressive%2Cq_auto%2Cw_880/https://dev-to-uploads.s3.amazonaws.com/i/8se40pvo751as9a9vef1.png)
+
+A runner is a tool or program that is used to execute a specific task or set of tasks. Runners are commonly used in continuous integration and continuous delivery (CI/CD) workflows to automate the building, testing, and deployment of code.
+
+In this project, we're using runners to execute tasks for our GitHub repository linked to the GitHub Actions workflow we hav configured. The runners will be asked to do the actions listed in the workflow files when a workflow is activated. The tasks will then be carried out by the runners, who will also supply the input and output required for each stage of the workflow.
+
+We used two types of runners:
+ 
+**GitHub runner**
+Enables you to carry out operations like creating and testing code. As long as the repository is linked to a GitHub Actions workflow, you can use the GitHub runner to carry out actions for any GitHub repository to which you have access.
+
+**Self-hosted Runner**
+It allows you to run your GitHub Actions workflows on your own infrastructure, rather than on the shared runner infrastructure provided by GitHub. The benefit of using this tool is to be able to run your workflows on a specific platform or environment having more control over the resources used to run them. In our case, we are using the self-hosted runners to run the docker build-image workflow.
 
 To set up your self-hosted runner, you will need to install the GitHub Actions runner software on the virtual machine previously created. Once the runner software is installed, you can register the runner with your GitHub repository using a token. These steps are defined in the [_Vagrantfile_](https://github.com/BC-LT-AT-FS-02/kot-gh-self-hosted-runner/blob/main/Vagrantfile) used for this project.
 
@@ -88,3 +99,5 @@ runs-on: self-hosted
 The runner will download the necessary code and dependencies for the workflow, and then execute the steps defined in the workflow.
 
 You can also set up multiple runners to run your workflows in parallel, which can be useful for speeding up the execution of your workflows. For this project, each team member should have his own runner created in the repository.
+
+To see what workflows configured this project, please visit the Workflow Overview section.
