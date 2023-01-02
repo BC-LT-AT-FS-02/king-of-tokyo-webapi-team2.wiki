@@ -102,4 +102,4 @@ The runner will download the necessary code and dependencies for the workflow, a
 
 You can also set up multiple runners to run your workflows in parallel, which can be useful for speeding up the execution of your workflows. For this project, each team member should have his own runner created in the repository.
 
-To see what workflows configured this project, please visit the Workflow Overview section.
+To see the workflows configured this project, please visit the [_Workflow Overview_](https://github.com/BC-LT-AT-FS-02/king-of-tokyo-webapi-team2/wiki/Workflow-overview) section.
