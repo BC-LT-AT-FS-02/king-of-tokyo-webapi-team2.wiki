@@ -4,6 +4,7 @@
 1. [What is King of Tokyo?](#what-is-king-of-tokyo?)
 2. [KoT Rulebook](#kot-rulebook)
 3. [What do we accomplish?](#what-do-we-accomplish?)
+3. [API Endpoints](#api-endpoints)
 
 ## What is King of Tokyo?
 King of Tokyo is a 2-6 multiplayer gameboard where you play as mutant monsters, gigantic robots, or strange aliens—all of whom are destroying Tokyo and whacking each other to become the one and only King of Tokyo. 
@@ -19,4 +20,10 @@ https://cdn.shopify.com/s/files/1/0049/3351/7425/files/KOT2-rulebook_EN.pdf?1387
 
 ## What do we accomplish?
 The KOT project is a REST API service that contains among other things, models, services, and controllers that allows to setup and configure a King of Tokyo board game based on the pre existing rules. The REST API contains 'Monster', 'Player', 'Game', and more, where it's possible to retrieve, post, update, or delete data from the cloud hosted database through the endpoints we put in place.
+
+## API Endpoints
+- [_Player_](http://ec2-34-200-230-34.compute-1.amazonaws.com:7021/player)
+- [_Monster_](http://ec2-34-200-230-34.compute-1.amazonaws.com:7021/monster)
+- [_Game_](http://ec2-34-200-230-34.compute-1.amazonaws.com:7021/game)
+- [_Turn_](http://ec2-34-200-230-34.compute-1.amazonaws.com:7021/turn)
 
