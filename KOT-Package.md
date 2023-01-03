@@ -19,3 +19,5 @@ or
 ```
 dotnet add package BC.LT.AT.FS.02.Team2.King.Of.Tokyo.WebAPI --version 1.0.0
 ```
+<img width="1226" alt="Captura de Pantalla 2023-01-03 a la(s) 14 07 41" src="https://user-images.githubusercontent.com/101685121/210405809-b0c4e948-d549-49ed-836b-29215b60b053.png">
+
