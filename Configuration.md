@@ -61,14 +61,12 @@ vagrant ssh
 vagrant halt
 ```
 
-## GitHub Actions
-
 ## Runners
 ![](https://res.cloudinary.com/practicaldev/image/fetch/s--AooPIzT9--/c_limit%2Cf_auto%2Cfl_progressive%2Cq_auto%2Cw_880/https://dev-to-uploads.s3.amazonaws.com/i/8se40pvo751as9a9vef1.png)
 
 A runner is a tool or program that is used to execute a specific task or set of tasks. Runners are commonly used in continuous integration and continuous delivery (CI/CD) workflows to automate the building, testing, and deployment of code.
 
-In this project, we're using runners to execute tasks for our GitHub repository linked to the GitHub Actions workflow we hav configured. The runners will be asked to do the actions listed in the workflow files when a workflow is activated. The tasks will then be carried out by the runners, who will also supply the input and output required for each stage of the workflow.
+In this project, we're using runners to execute tasks for our GitHub repository linked to the GitHub Actions workflow we have configured. The runners will be asked to do the actions listed in the workflow files when a workflow is activated. The tasks will then be carried out by the runners, who will also supply the input and output required for each stage of the workflow.
 
 We used two types of runners:
  
