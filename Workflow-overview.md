@@ -42,7 +42,13 @@ This flow is the continuation of the project main process and its executed after
 
 This flow is triggered after a change occurs in the main branch and will basically build and push a functional docker image of the KOT project to docker hub. It is a completely independent pipeline and it'll run on a self hosted runner of GitHub actions.
 
-![](https://i.imgur.com/mEnOPdC.png)
+![](https://i.imgur.com/fR20d8N.png)
+
+## Dev server deploy flow:
+
+This flow is triggered as a secondary job in the main pipeline and will deploy a KOT docker image in the development server. This server consist on a virtual machine hosting docker using the EC2 service from AWS.
+
+![](https://i.imgur.com/y0wIk13.png)
 
 
 
