@@ -25,5 +25,4 @@ The KOT project is a REST API service that contains among other things, models, 
 - [_Player_](http://ec2-34-200-230-34.compute-1.amazonaws.com:7021/player)
 - [_Monster_](http://ec2-34-200-230-34.compute-1.amazonaws.com:7021/monster)
 - [_Game_](http://ec2-34-200-230-34.compute-1.amazonaws.com:7021/game)
-- [_Turn_](http://ec2-34-200-230-34.compute-1.amazonaws.com:7021/turn)
 
