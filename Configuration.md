@@ -40,6 +40,9 @@ The main idea behind this model is keeping the main code in a constant deployabl
 
 
 ## Virtual Machine Setup
+![](https://phoenixnap.com/blog/wp-content/uploads/2021/08/benefits-of-virtualization.png)
+Virtual machines allow a team to build, test, and deploy code within simulated environments without wasting computing resources. The benefits of virtualization include: More agility, flexibility, and scalability during development. For our project we are configuring Ubuntu in our VM.
+
 - Prerequisites:
 1. Download and install the latest version of [VirtualBox](https://www.virtualbox.org/). 
 2. Download and install [Vagrant](http://www.vagrantup.com/).
