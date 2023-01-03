@@ -15,6 +15,8 @@ In SonarCloud terminology, a scanner is the piece of software that performs th
 Typically, a scanner is configured to work as part of your build pipeline. SonarSource provides different versions of the SonarScanner tool for different set-ups. 
 ## How the scanners work
 When the scanner is invoked it executes the analysis on the code and sends the results back up to SonarCloud, where they are processed, stored, and displayed in the SonarCloud interface. 
+<img width="918" alt="Captura de Pantalla 2023-01-03 a la(s) 14 05 10" src="https://user-images.githubusercontent.com/101685121/210405396-6f990c93-b49f-4f4f-851d-505528c83466.png">
+
 ## Prerequisites for scanners
 - Java 11 or greater 
 The SDK corresponding to your build system:
